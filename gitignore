@@ -1,0 +1,26 @@
+# Vivado generated files - do not commit these
+*.jou
+*.log
+*.pb
+*.dcp
+*.xpr
+*.bit
+*.ltx
+.Xil/
+vivado_project/
+*/vivado_project/
+*/.cache/
+*/NA/
+*_synth_*
+*_impl_*
+*.runs/
+*.sim/
+*.ip_user_files/
+*.gen/
+*.hw/
+*.vcd
+
+# Keep results and docs
+!results/*.png
+!results/*.csv
+!docs/*.png
